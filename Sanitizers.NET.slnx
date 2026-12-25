@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Sanitizer.Html.Tests/Sanitizer.Html.Tests.csproj" />
   <Project Path="Sanitizer.Html/Sanitizer.Html.csproj" />
+  <Project Path="Sanitizer.Pdf/Sanitizer.Pdf.csproj" />
 </Solution>

@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net48;net8.0</TargetFrameworks>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(TargetFramework)'=='net8.0'">
+        <PublishAot>true</PublishAot>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <InternalsVisibleTo Include="LibPdfSanitizerTests" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="itext" Version="8.0.3" />
+      <PackageReference Include="itext.bouncy-castle-adapter" Version="8.0.3" />
+    </ItemGroup>
+
+</Project>
