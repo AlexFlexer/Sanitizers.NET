@@ -2,6 +2,8 @@
 
     <PropertyGroup>
         <TargetFrameworks>net48;net8.0</TargetFrameworks>
+		<Description>A .NET library for aggressively sanitizing PDF documents by stripping embedded scripts and interactive content.</Description>
+		<PackageTags>sanitizer;pdf;security;xss;document;dotnet;csharp</PackageTags>
     </PropertyGroup>
 
     <PropertyGroup Condition="'$(TargetFramework)'=='net8.0'">

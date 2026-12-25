@@ -1,13 +1,28 @@
 <Project>
     <PropertyGroup>
-        <Version>1.0</Version>
+        <Version>1.1</Version>
         <PackageOutputPath>$(SolutionDir)NuGetPackages</PackageOutputPath>
     </PropertyGroup>
 
 	<PropertyGroup Condition="'$(IsTestProject)' != 'true'">
+		<Authors>AlexFlexer</Authors>
+		<Company>AlexFlexer</Company>
+		<Copyright>Copyright © 2026 AlexFlexer</Copyright>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+		<PackageProjectUrl>https://github.com/AlexFlexer/Sanitizers.NET</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/AlexFlexer/Sanitizers.NET</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>sanitizer;security;xss;html;pdf;dotnet;csharp</PackageTags>
+		
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
+
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<DebugType>embedded</DebugType>
+		<ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
 	</PropertyGroup>
 
 	<ItemGroup>

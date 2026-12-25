@@ -2,6 +2,8 @@
 
   <PropertyGroup>
       <TargetFrameworks>net48;net8.0</TargetFrameworks>
+	  <Description>A .NET library for sanitizing HTML and electronic documents by removing scripts, event handlers, CDATA injections, and unsafe styles.</Description>
+	  <PackageTags>sanitizer;html;xss;security;cdata;dotnet;csharp</PackageTags>
   </PropertyGroup>
 
     <PropertyGroup Condition="'$(TargetFramework)'=='net8.0'">
