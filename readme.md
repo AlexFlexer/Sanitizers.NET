@@ -3,7 +3,7 @@ My personal collection of content sanitizers I used to use across my different p
 
 # Usage
 
-First, get the nuget packages your preferred way: <a href="https://www.nuget.org/packages/Sanitizer.Html/">Sanitizer.Html</a>, <a href="https://www.nuget.org/packages/Sanitizer.Pdf/">Sanitizer.Pdf</a>.
+First, get the nuget packages your preferred way: [Sanitizer.Html](https://www.nuget.org/packages/Sanitizer.Html/), [Sanitizer.Pdf]("https://www.nuget.org/packages/Sanitizer.Pdf/).
 
 Then, usage in code is very simple:
 
@@ -28,14 +28,13 @@ SanitizerPdf.Sanitize(inputPath, outputPath);
 A library for sanitizing electronic documents by removing JS and CDATA scripts. This library is used in the parsers implemented within this solution.
 
 Features:
-<ul>
-<li>removal of script tags</li>
-<li>removal of event handler attributes (such as `onkeydown`, `onload`, etc.; see the full list here: <a href="https://www.w3schools.com/tags/ref_eventattributes.asp">list of HTML event attributes</a>)</li>
-<li>removal of object tags and interactive content, only static base64-encoded images are allowed</li>
-<li>sanitization of CDATA sections, as they can also contain scripts</li>
-<li>sanitization of styles to remove scripts—specifically, rule values ​​such as `url(javascript:...)`</li>
-<li>... and many other features, see the tests and the code</li>
-</ul>
+
+- removal of script tags
+- removal of event handler attributes (such as `onkeydown`, `onload`, etc.; see the full list here: [list of HTML event attributes](https://www.w3schools.com/tags/ref_eventattributes.asp))
+- removal of object tags and interactive content, only static base64-encoded images are allowed
+- sanitization of CDATA sections, as they can also contain scripts
+- sanitization of styles to remove scripts—specifically, rule values ​​such as `url(javascript:...)`
+- ... and many other features, see the tests and the code
 
 ### Sanitizer.Pdf
 A library for sanitizing PDF documents by removing scripts and interactive content. It performs a very aggressive cleanup, stripping out
