@@ -2,15 +2,31 @@
 My personal collection of content sanitizers I used to use across my different projects, now open sourced!
 
 # Usage
-Will drop it here as soon as pipeline is set up.
+
+First, get the nuget packages your preferred way: <a href="https://www.nuget.org/packages/Sanitizer.Html/">Sanitizer.Html</a>, <a href="https://www.nuget.org/packages/Sanitizer.Pdf/">Sanitizer.Pdf</a>.
+
+Then, usage in code is very simple:
+
+**Sanitizer.Html**:
+```
+var html = "<html>Some content<script>alert('hello world!');</script></html>";
+var result = SanitizerHtml.Sanitize(html);
+```
+
+**Sanitizer.Pdf**:
+```
+// sanitizing file and saving the result right into it
+SanitizerPdf.Sanitize(inputPath);
+
+// sanitizing file and saving the result in another file
+SanitizerPdf.Sanitize(inputPath, outputPath);
+```
 
 # The sanitizers
 
 ### Sanitizer.Html
 A library for sanitizing electronic documents by removing JS and CDATA scripts. This library is used in the parsers implemented within this solution.
 
-<details>
-<summary>Expand this section to view the full list of security measures applied by this library.</summary>
 Features:
 <ul>
 <li>removal of script tags</li>
@@ -20,7 +36,6 @@ Features:
 <li>sanitization of styles to remove scripts—specifically, rule values ​​such as `url(javascript:...)`</li>
 <li>... and many other features, see the tests and the code</li>
 </ul>
-</details>
 
 ### Sanitizer.Pdf
 A library for sanitizing PDF documents by removing scripts and interactive content. It performs a very aggressive cleanup, stripping out
